@@ -1,0 +1,14 @@
+{
+    "domain": "tianlun_gas",
+    "name": "天伦燃气",
+    "codeowners": [],
+    "config_flow": true,
+    "dependencies": [],
+    "documentation": "",
+    "integration_type": "service",
+    "iot_class": "cloud_polling",
+    "requirements": [
+        "aiohttp"
+    ],
+    "version": "1.0.0"
+}

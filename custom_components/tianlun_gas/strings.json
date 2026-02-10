@@ -1,0 +1,31 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "天伦燃气配置",
+                "description": "请输入从微信小程序抓包获取的凭据",
+                "data": {
+                    "meter_uuid": "燃气表UUID (meterUUID)",
+                    "user_token": "用户令牌 (userToken)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "无法连接到天伦燃气服务器，请检查凭据是否正确"
+        },
+        "abort": {
+            "already_configured": "该燃气表已配置"
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "天伦燃气选项",
+                "data": {
+                    "user_token": "用户令牌 (userToken)",
+                    "update_interval": "更新间隔 (秒，最小300)"
+                }
+            }
+        }
+    }
+}
